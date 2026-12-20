@@ -6,19 +6,19 @@ Final Project Kelompok, [NAMA MATA KULIAH], [KELAS], [SEMESTER/TAHUN].
 
 ## Identitas Kelompok
 
-Kelompok: [NOMOR/NAMA]
+Kelompok: 15
 
-| Nama | NRP | Kontribusi |
-|---|---|---|
-| [Nama 1] | [NRP] | [misal: modeling Blender, texturing, material PBR, penataan scene] |
-| [Nama 2] | [NRP] | [misal: lighting, post-processing, optimasi dan evaluasi performa] |
-| [Nama 3] | [NRP] | [misal: player, interaksi, Shader Graph, VFX, build] |
+| Nama | NRP | 
+|---|---|
+| Nadine Aulia Putri Fanani | 5025231206 | 
+| Salwa Fitri Fadiyah Hanan | 5025231220 | 
+
 
 ## Tautan
 
-- Build (Windows): [LINK UNDUH]
-- Video demo: [LINK VIDEO]
-- Repository: [LINK GITHUB]
+
+- Video demo: [[LINK VIDEO]](https://youtu.be/Nw2nvX0u0EQ)
+
 
 ## Konsep dan Tema
 
